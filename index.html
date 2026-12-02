@@ -1,0 +1,606 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f8f6f1">
+<title>Undangan Pernikahan | Jaelani Sidik & Giti Sri Nita</title>
+<meta name="description" content="Undangan pernikahan Jaelani Sidik dan Giti Sri Nita, 5 Desember 2026.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+:root{
+ --ink:#514b43;
+ --muted:#81796e;
+ --green:#87917c;
+ --line:#dedbd2;
+ --paper:#fbfaf7;
+ --white:#fff
+}
+
+*{box-sizing:border-box}
+
+html{scroll-behavior:smooth}
+
+body{
+ margin:0;
+ background:var(--paper);
+ color:var(--ink);
+ font-family:Montserrat,Arial,sans-serif;
+ font-weight:300;
+ line-height:1.8
+}
+
+button,a{font:inherit}
+
+.hero{
+ min-height:100svh;
+ display:grid;
+ place-items:center;
+ text-align:center;
+ padding:42px 20px;
+ position:relative;
+ overflow:hidden;
+ background:radial-gradient(ellipse at 50% 48%,#fff 0,#fbfaf7 62%,#f1eee7 100%)
+}
+
+.hero:before,.hero:after{
+ content:"";
+ position:absolute;
+ width:260px;
+ height:430px;
+ border:1px solid #d9ded2;
+ border-radius:50%;
+ opacity:.55;
+ transform:rotate(38deg);
+ pointer-events:none
+}
+
+.hero:before{left:-145px;top:-120px}
+.hero:after{right:-145px;bottom:-130px}
+
+.hero-inner{
+ max-width:680px;
+ position:relative;
+ z-index:1
+}
+
+.eyebrow{
+ letter-spacing:.28em;
+ text-transform:uppercase;
+ font-size:10px;
+ color:var(--muted)
+}
+
+.ornament{
+ font-family:"Cormorant Garamond",serif;
+ color:var(--green);
+ font-size:40px;
+ line-height:1.2;
+ margin:14px
+}
+
+h1,h2,.names,.amp{
+ font-family:"Cormorant Garamond",Georgia,serif;
+ font-weight:400
+}
+
+h1{
+ font-size:clamp(48px,10vw,82px);
+ line-height:.95;
+ margin:20px 0 8px;
+ color:#5d6257
+}
+
+.amp{
+ font-size:42px;
+ color:#a8a18f;
+ display:block;
+ margin:4px
+}
+
+.date{
+ letter-spacing:.2em;
+ font-size:12px;
+ margin:24px 0;
+ color:var(--muted)
+}
+
+.btn{
+ display:inline-block;
+ border:1px solid #aeb5a5;
+ color:#5b6657;
+ text-decoration:none;
+ padding:12px 25px;
+ border-radius:2px;
+ background:#fff9;
+ margin:8px 5px;
+ letter-spacing:.12em;
+ text-transform:uppercase;
+ font-size:10px;
+ cursor:pointer;
+ transition:.2s
+}
+
+.btn:hover{background:#e9ede5}
+
+.section{
+ padding:76px 20px;
+ text-align:center
+}
+
+.section-inner{
+ max-width:760px;
+ margin:auto
+}
+
+.soft{background:#f3f2ec}
+
+.names{
+ font-size:clamp(38px,8vw,58px);
+ line-height:1.1;
+ margin:12px 0;
+ color:#646b5e
+}
+
+.bodycopy{
+ max-width:590px;
+ margin:18px auto;
+ color:var(--muted);
+ font-size:13px
+}
+
+.divider{
+ width:70px;
+ height:1px;
+ background:#b9c0b1;
+ margin:24px auto
+}
+
+.date-big{
+ font-family:"Cormorant Garamond",serif;
+ font-size:35px;
+ color:#68715f
+}
+
+.card{
+ border:1px solid var(--line);
+ background:#fff;
+ padding:28px 22px;
+ margin:14px auto;
+ max-width:520px
+}
+
+.card h3{
+ font-family:"Cormorant Garamond",serif;
+ font-weight:500;
+ font-size:30px;
+ margin:0 0 8px;
+ color:#66705f
+}
+
+.countdown{
+ display:flex;
+ justify-content:center;
+ gap:12px;
+ margin:26px auto;
+ flex-wrap:wrap
+}
+
+.count{
+ min-width:74px;
+ padding:12px 8px;
+ border:1px solid var(--line);
+ background:#fff
+}
+
+.count strong{
+ display:block;
+ font-family:"Cormorant Garamond",serif;
+ font-size:30px;
+ font-weight:500;
+ line-height:1.1
+}
+
+.count span{
+ font-size:9px;
+ letter-spacing:.12em;
+ text-transform:uppercase;
+ color:var(--muted)
+}
+
+.mapbox{
+ border:1px solid var(--line);
+ padding:22px;
+ background:#fff;
+ max-width:570px;
+ margin:20px auto
+}
+
+footer{
+ padding:46px 20px;
+ text-align:center;
+ background:#e9ebe4;
+ color:#68705f
+}
+
+footer .names{font-size:35px}
+
+.flower{
+ color:#9aa58f;
+ font-size:27px;
+ letter-spacing:8px
+}
+
+.small{
+ font-size:11px;
+ color:var(--muted)
+}
+
+/* TOMBOL MUSIK */
+.music-control{
+ position:fixed;
+ right:18px;
+ bottom:18px;
+ z-index:9999;
+ background:#87917c;
+ color:white;
+ border:1px solid #fff;
+ padding:11px 17px;
+ border-radius:30px;
+ font-size:10px;
+ letter-spacing:1px;
+ cursor:pointer;
+ box-shadow:0 3px 12px #0002
+}
+
+.music-control:hover{
+ background:#68745f
+}
+
+@media(min-width:700px){
+ .section{padding:96px 24px}
+}
+</style>
+</head>
+
+<body>
+
+<!-- PEMUTAR MUSIK -->
+<audio id="weddingMusic" loop preload="none">
+ <source src="musik-romantis.mp3" type="audio/mpeg">
+ Browser Anda tidak mendukung pemutar audio.
+</audio>
+
+<!-- TOMBOL MUSIK ON/OFF -->
+<button class="music-control" id="musicToggle" type="button">
+ ♫ MUSIK OFF
+</button>
+
+<!-- HALAMAN PEMBUKA -->
+<header class="hero" id="beranda">
+ <div class="hero-inner">
+
+  <div class="flower">❀ ✿ ❀</div>
+  <div class="eyebrow">The Wedding Invitation</div>
+  <div class="ornament">❦</div>
+
+  <p class="eyebrow">
+   Dengan memohon rahmat dan ridho Allah SWT
+  </p>
+
+  <h1>Jaelani Sidik</h1>
+  <span class="amp">&</span>
+  <h1>Giti Sri Nita</h1>
+
+  <p class="date">SABTU · 5 DESEMBER 2026</p>
+
+  <p class="small">
+   Kami mengundang Bapak/Ibu/Saudara/i untuk hadir
+   dan memberikan doa restu.
+  </p>
+
+  <button class="btn" id="openInvitation" type="button">
+   BUKA UNDANGAN
+  </button>
+
+  <div class="ornament">❦</div>
+ </div>
+</header>
+
+<main>
+
+<!-- ISI UNDANGAN -->
+<section class="section" id="undangan">
+ <div class="section-inner">
+
+  <div class="flower">❀</div>
+
+  <div class="eyebrow">
+   Assalamu’alaikum Warahmatullahi Wabarakatuh
+  </div>
+
+  <p class="bodycopy">
+   Dengan memohon rahmat dan ridho Allah SWT,
+   kami bermaksud menyelenggarakan pernikahan kami.
+   Merupakan suatu kehormatan dan kebahagiaan bagi kami
+   apabila Bapak/Ibu/Saudara/i berkenan hadir
+   untuk memberikan doa restu.
+  </p>
+
+  <div class="divider"></div>
+
+  <div class="names">Jaelani Sidik</div>
+  <div class="amp">&</div>
+  <div class="names">Giti Sri Nita</div>
+
+  <p class="bodycopy">
+   Merupakan kebahagiaan bagi kami untuk memulai
+   perjalanan baru bersama. Semoga Allah SWT
+   senantiasa melimpahkan keberkahan dalam keluarga kami.
+  </p>
+
+ </div>
+</section>
+
+<!-- WAKTU ACARA -->
+<section class="section soft" id="acara">
+ <div class="section-inner">
+
+  <div class="eyebrow">Save the Date</div>
+
+  <h2 class="date-big">Sabtu, 5 Desember 2026</h2>
+
+  <div class="divider"></div>
+
+  <div class="countdown" aria-label="Hitung mundur">
+
+   <div class="count">
+    <strong id="days">--</strong>
+    <span>Hari</span>
+   </div>
+
+   <div class="count">
+    <strong id="hours">--</strong>
+    <span>Jam</span>
+   </div>
+
+   <div class="count">
+    <strong id="minutes">--</strong>
+    <span>Menit</span>
+   </div>
+
+   <div class="count">
+    <strong id="seconds">--</strong>
+    <span>Detik</span>
+   </div>
+
+  </div>
+
+  <div class="card">
+   <div class="flower">✿</div>
+   <h3>Akad Nikah</h3>
+   <p><strong>Sabtu, 5 Desember 2026</strong></p>
+   <p class="small">PUKUL 09:00 WIB</p>
+  </div>
+
+ </div>
+</section>
+
+<!-- LOKASI -->
+<section class="section" id="lokasi">
+ <div class="section-inner">
+
+  <div class="eyebrow">Lokasi Acara</div>
+
+  <h2 class="date-big">Dengan hormat kami mengundang</h2>
+
+  <div class="mapbox">
+
+   <div class="flower">⌖</div>
+
+   <h3 style="font-family:'Cormorant Garamond',serif;font-size:28px;font-weight:500;margin:8px">
+    Desa Sigong
+   </h3>
+
+   <p class="bodycopy">
+    Samping SD Negeri 1 Sigong,<br>
+    Kecamatan Lemahabang
+   </p>
+
+   <a class="btn"
+      target="_blank"
+      rel="noopener"
+      href="https://www.google.com/maps/search/?api=1&query=SD+Negeri+1+Sigong%2C+Lemahabang%2C+Cirebon%2C+Jawa+Barat">
+    BUKA GOOGLE MAPS
+   </a>
+
+  </div>
+ </div>
+</section>
+
+<!-- DOA DAN RESTU -->
+<section class="section soft">
+ <div class="section-inner">
+
+  <div class="flower">❀ ✿ ❀</div>
+
+  <h2 class="date-big">Doa & Restu</h2>
+
+  <p class="bodycopy">
+   Merupakan suatu kebahagiaan dan kehormatan
+   bagi kami apabila Bapak/Ibu/Saudara/i berkenan hadir
+   untuk memberikan doa restu kepada kedua mempelai.
+  </p>
+
+  <p class="bodycopy">
+   Atas kehadiran dan doa restunya,
+   kami mengucapkan terima kasih.
+  </p>
+
+  <div class="divider"></div>
+
+  <div class="eyebrow">
+   Wassalamu’alaikum Warahmatullahi Wabarakatuh
+  </div>
+
+  <div class="names" style="font-size:38px;margin-top:22px">
+   Jae & Giti
+  </div>
+
+  <button class="btn" id="shareBtn" type="button">
+   BAGIKAN UNDANGAN
+  </button>
+
+  <p class="small" id="shareNote">❀ ✿ ❀</p>
+
+ </div>
+</section>
+
+</main>
+
+<!-- PENUTUP -->
+<footer>
+ <div class="flower">❀</div>
+ <div class="eyebrow">The Wedding of</div>
+
+ <div class="names">
+  Jaelani Sidik & Giti Sri Nita
+ </div>
+
+ <p class="small">
+  5 Desember 2026 · Dengan penuh rasa syukur
+ </p>
+</footer>
+
+<script>
+
+/* HITUNG MUNDUR PERNIKAHAN */
+const target = new Date('2026-12-05T09:00:00+07:00').getTime();
+
+function tick(){
+
+ const diff = target - Date.now();
+
+ if(diff <= 0){
+  ['days','hours','minutes','seconds'].forEach(id=>{
+   document.getElementById(id).textContent='0';
+  });
+  return;
+ }
+
+ const vals = {
+  days:Math.floor(diff/86400000),
+  hours:Math.floor(diff%86400000/3600000),
+  minutes:Math.floor(diff%3600000/60000),
+  seconds:Math.floor(diff%60000/1000)
+ };
+
+ Object.entries(vals).forEach(([id,value])=>{
+  document.getElementById(id).textContent =
+   String(value).padStart(2,'0');
+ });
+}
+
+tick();
+setInterval(tick,1000);
+
+
+/* FITUR MUSIK */
+const weddingMusic = document.getElementById('weddingMusic');
+const musicToggle = document.getElementById('musicToggle');
+const openInvitation = document.getElementById('openInvitation');
+
+let musicPlaying = false;
+
+async function playMusic(){
+
+ try{
+  await weddingMusic.play();
+
+  musicPlaying = true;
+  musicToggle.textContent = '♫ MUSIK ON';
+
+ }catch(error){
+
+  musicPlaying = false;
+  musicToggle.textContent = '♫ MUSIK OFF';
+
+  alert('Musik belum dapat diputar. Pastikan file musik-romantis.mp3 sudah diunggah ke GitHub.');
+ }
+}
+
+function stopMusic(){
+
+ weddingMusic.pause();
+ musicPlaying = false;
+ musicToggle.textContent = '♫ MUSIK OFF';
+
+}
+
+/* TOMBOL BUKA UNDANGAN */
+openInvitation.addEventListener('click',()=>{
+
+ document.getElementById('undangan').scrollIntoView({
+  behavior:'smooth'
+ });
+
+ if(!musicPlaying){
+  playMusic();
+ }
+
+});
+
+/* TOMBOL MUSIK ON/OFF */
+musicToggle.addEventListener('click',()=>{
+
+ if(musicPlaying){
+  stopMusic();
+ }else{
+  playMusic();
+ }
+
+});
+
+
+/* BAGIKAN UNDANGAN */
+document.getElementById('shareBtn').addEventListener('click',async()=>{
+
+ const data = {
+  title:document.title,
+  text:'Undangan Pernikahan Jaelani Sidik & Giti Sri Nita — 5 Desember 2026',
+  url:location.href
+ };
+
+ try{
+
+  if(navigator.share){
+
+   await navigator.share(data);
+
+  }else{
+
+   await navigator.clipboard.writeText(location.href);
+
+   document.getElementById('shareNote').textContent =
+    'Tautan undangan berhasil disalin.';
+
+  }
+
+ }catch(error){
+
+  document.getElementById('shareNote').textContent =
+   'Silakan salin alamat website dari browser untuk membagikannya.';
+
+ }
+
+});
+
+</script>
+
+</body>
+</html>
