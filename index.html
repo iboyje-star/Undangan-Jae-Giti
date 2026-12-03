@@ -602,5 +602,180 @@ document.getElementById('shareBtn').addEventListener('click',async()=>{
 
 </script>
 
+<!-- SECTION KIRIM HADIAH -->
+<section class="gift-section">
+  <div class="gift-container">
+    <div class="gift-icon">🎁</div>
+
+    <h2>KIRIM HADIAH</h2>
+
+    <p class="gift-message">
+      Doa kalian adalah hadiah terindah.
+      Traktir kami kopi pengantin, boleh banget.
+      Biar perjalanan baru kami makin manis! ☕💕
+    </p>
+
+    <!-- DANA -->
+    <div class="gift-card dana-card">
+      <div class="gift-brand">DANA</div>
+      <div class="gift-number">082117146768</div>
+      <div class="gift-owner">JAELANI SIDIK</div>
+      <button onclick="copyGiftNumber('082117146768', this)">
+        📋 SALIN NOMOR DANA
+      </button>
+    </div>
+
+    <!-- BANK BJB -->
+    <div class="gift-card bjb-card">
+      <div class="gift-brand">bank bjb</div>
+      <div class="gift-number">0166061911101</div>
+      <div class="gift-owner">JAELANI SIDIK</div>
+      <button onclick="copyGiftNumber('0166061911101', this)">
+        📋 SALIN NOMOR REKENING
+      </button>
+    </div>
+
+    <div class="gift-thanks">
+      Terima kasih atas doa dan tanda kasihnya.
+      Semoga kebaikan kalian dibalas dengan keberkahan. ❤️
+    </div>
+  </div>
+</section>
+
+<style>
+.gift-section {
+  padding: 65px 20px;
+  background: #f8f3ed;
+  text-align: center;
+  font-family: Georgia, serif;
+}
+
+.gift-container {
+  max-width: 430px;
+  margin: auto;
+}
+
+.gift-icon {
+  font-size: 42px;
+  margin-bottom: 12px;
+}
+
+.gift-section h2 {
+  color: #98744f;
+  letter-spacing: 4px;
+  font-size: 23px;
+  margin-bottom: 18px;
+}
+
+.gift-message {
+  color: #66574c;
+  line-height: 1.8;
+  font-size: 15px;
+  margin-bottom: 28px;
+}
+
+.gift-card {
+  padding: 25px 18px;
+  border-radius: 16px;
+  margin: 18px 0;
+  box-shadow: 0 5px 18px rgba(0,0,0,.06);
+}
+
+.dana-card {
+  background: #eaf3ff;
+  color: #1765a8;
+}
+
+.bjb-card {
+  background: #eaf1e9;
+  color: #23613e;
+}
+
+.gift-brand {
+  font-family: Arial, sans-serif;
+  font-size: 25px;
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+.gift-number {
+  font-family: Arial, sans-serif;
+  font-size: 21px;
+  font-weight: bold;
+  letter-spacing: 1px;
+  margin-bottom: 8px;
+}
+
+.gift-owner {
+  font-family: Arial, sans-serif;
+  font-size: 12px;
+  letter-spacing: 2px;
+  margin-bottom: 20px;
+}
+
+.gift-card button {
+  border: none;
+  padding: 12px 20px;
+  border-radius: 30px;
+  background: #98744f;
+  color: white;
+  font-size: 11px;
+  letter-spacing: 1px;
+  cursor: pointer;
+}
+
+.gift-card button:active {
+  transform: scale(.96);
+}
+
+.gift-thanks {
+  color: #8b7765;
+  font-size: 13px;
+  line-height: 1.8;
+  margin-top: 28px;
+  font-style: italic;
+}
+</style>
+
+<script>
+function copyGiftNumber(number, button) {
+  const original = button.innerHTML;
+
+  function success() {
+    button.innerHTML = "✓ BERHASIL DISALIN";
+    setTimeout(() => {
+      button.innerHTML = original;
+    }, 2000);
+  }
+
+  if (navigator.clipboard && window.isSecureContext) {
+    navigator.clipboard.writeText(number)
+      .then(success)
+      .catch(() => fallbackCopy(number, success));
+  } else {
+    fallbackCopy(number, success);
+  }
+}
+
+function fallbackCopy(number, success) {
+  const input = document.createElement("textarea");
+  input.value = number;
+  document.body.appendChild(input);
+  input.select();
+
+  try {
+    if (document.execCommand("copy")) {
+      success();
+    } else {
+      alert("Silakan salin nomor secara manual: " + number);
+    }
+  } catch (e) {
+    alert("Silakan salin nomor secara manual: " + number);
+  }
+
+  input.remove();
+}
+</script>
+
 </body>
 </html>
